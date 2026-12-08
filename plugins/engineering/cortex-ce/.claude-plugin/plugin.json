@@ -1,0 +1,14 @@
+{
+  "$schema": "../../../../schemas/plugin.schema.json",
+  "name": "cortex-ce",
+  "version": "0.1.0",
+  "description": "Software factories over Compound Engineering: deliver a batch of tickets unattended on one local branch",
+  "author": {
+    "name": "Alexander Danilenko",
+    "url": "https://github.com/alexander-danilenko"
+  },
+  "repository": "https://github.com/alexander-danilenko/cortex-claude-code-plugins",
+  "license": "MIT",
+  "keywords": ["compound-engineering", "orchestration", "automation"],
+  "dependencies": ["compound-engineering@compound-engineering-plugin"]
+}

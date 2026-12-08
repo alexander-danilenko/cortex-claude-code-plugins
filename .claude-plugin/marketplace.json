@@ -4,6 +4,7 @@
   "owner": {
     "name": "Alexander Danilenko"
   },
+  "allowCrossMarketplaceDependenciesOn": ["compound-engineering-plugin"],
   "plugins": [
     {
       "name": "cortex-communication",
@@ -70,6 +71,14 @@
       "description": "Legacy modernization patterns and spec mining of legacy systems",
       "category": "engineering",
       "tags": ["architecture", "legacy", "requirements"]
+    },
+    {
+      "name": "cortex-ce",
+      "source": "./plugins/engineering/cortex-ce",
+      "description": "Software factories over Compound Engineering: deliver a batch of tickets unattended on one local branch",
+      "category": "engineering",
+      "tags": ["compound-engineering", "orchestration", "automation"],
+      "dependencies": ["compound-engineering@compound-engineering-plugin"]
     }
   ]
 }

@@ -39,3 +39,8 @@ yarn.lock
 .claude/settings.local.json
 .remember/
 
+
+# Compound Engineering and Claude working docs
+docs/plans/
+docs/brainstorms/
+docs/claude-plans/

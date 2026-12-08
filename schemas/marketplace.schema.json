@@ -33,6 +33,13 @@
         }
       }
     },
+    "allowCrossMarketplaceDependenciesOn": {
+      "type": "array",
+      "description": "Other marketplaces whose plugins this marketplace's plugins may depend on",
+      "items": {
+        "type": "string"
+      }
+    },
     "metadata": {
       "type": "object",
       "description": "Optional marketplace metadata",

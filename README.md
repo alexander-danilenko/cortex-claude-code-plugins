@@ -36,7 +36,7 @@ There is nothing to paste at the start of a session and nothing to repeat on a f
 Browse the [`plugins/`](./plugins) directory to see what is inside. It has two groups:
 
 - [`plugins/common`](./plugins/common) — plugins useful in any project, such as writing and communication.
-- [`plugins/engineering`](./plugins/engineering) — plugins for languages, frameworks, testing, documentation, Jira, code review, and legacy modernization.
+- [`plugins/engineering`](./plugins/engineering) — plugins for languages, frameworks, testing, documentation, Jira, code review, legacy modernization, and Compound Engineering orchestration.
 
 Every plugin folder has its own `skills/` directory with one folder per skill. Open a `SKILL.md` to see what it does, then install the plugins that fit your needs. All plugin names start with `cortex-`, so they do not clash with third-party plugins. Each plugin folder has the same name as its plugin, for example `plugins/engineering/cortex-web`.
 
