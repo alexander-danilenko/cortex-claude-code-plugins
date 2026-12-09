@@ -45,7 +45,7 @@ Workers run CE's own review teams two levels below this session. If the user has
 ## 4. Plan the run and confirm
 
 - **Base.** `origin/develop` when `git ls-remote --heads origin develop` finds it, otherwise the remote default branch: the name after `ref: refs/heads/` in `git ls-remote --symref origin HEAD`. Use the bare branch name (`main`), not `origin/main`. With no remote, stop: the base must be fresh.
-- **Name.** `factory/<YYYYMMDD>-<NNN>-<word>`. NNN is one more than the highest counter among local `factory/<YYYYMMDD>-*` branches, zero-padded to three digits, starting at `001`. Get the word from `bash "${CLAUDE_SKILL_DIR}/scripts/pick-word.sh"`. The run name is the branch name without `factory/`.
+- **Name.** `factory/<YYYYMMDD>-<adjective>-<word>`, for example `factory/20261209-serene-tardis`. Get the `<adjective>-<word>` suffix from `bash "${CLAUDE_SKILL_DIR}/scripts/pick-word.sh"`. If a local branch or ledger with that name already exists, pick again. The run name is the branch name without `factory/`.
 - **Show the plan:** the branch name, the base, the ledger path, and a table of tickets in run order (position, key, title, blockers, ⚠️ with its reason).
 
 Without `--quiet`, wait for the user's explicit go-ahead and apply their changes (drop a ticket, keep a ⚠️ one). With `--quiet`, drop every ⚠️ ticket as `skipped` with its reason and continue without waiting.
